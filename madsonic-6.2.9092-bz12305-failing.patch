@@ -1,0 +1,5 @@
+diff -Nur --no-dereference madsonic-6.2.9092.old/root/etc/yum/post-actions/madsonic.action madsonic-6.2.9092/root/etc/yum/post-actions/madsonic.action
+--- madsonic-6.2.9092.old/root/etc/yum/post-actions/madsonic.action	1969-12-31 19:00:00.000000000 -0500
++++ madsonic-6.2.9092/root/etc/yum/post-actions/madsonic.action	2023-01-21 14:48:24.104000000 -0500
+@@ -0,0 +1 @@
++madsonic:any:/usr/bin/systemctl  daemon-reload ; /usr/bin/systemctl restart madsonic.service

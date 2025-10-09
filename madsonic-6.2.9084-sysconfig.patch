@@ -1,0 +1,25 @@
+diff -Nur --no-dereference madsonic-6.2.9092.old/root/etc/sysconfig/madsonic madsonic-6.2.9092/root/etc/sysconfig/madsonic
+--- madsonic-6.2.9092.old/root/etc/sysconfig/madsonic	2022-01-26 10:57:08.000000000 -0500
++++ madsonic-6.2.9092/root/etc/sysconfig/madsonic	2022-07-23 16:39:49.208000000 -0400
+@@ -24,3 +24,21 @@
+ # the music directories, otherwise changing album art and tags will fail.
+ 
+ MADSONIC_USER=root
++
++###for madsonic.service
++MADSONIC_HOME=/var/madsonic
++MADSONIC_HOST=0.0.0.0
++MADSONIC_PORT=4041
++MADSONIC_HTTPS_PORT=0
++MADSONIC_CONTEXT_PATH=/madsonic
++MADSONIC_MAX_MEMORY=350
++MADSONIC_DEFAULT_MUSIC_FOLDER=/var/media
++MADSONIC_DEFAULT_UPLOAD_FOLDER=/var/media/incoming
++MADSONIC_DEFAULT_PODCAST_FOLDER=/var/media/podcast
++MADSONIC_DEFAULT_PLAYLIST_IMPORT_FOLDER=/var/media/playlists/import
++MADSONIC_DEFAULT_PLAYLIST_EXPORT_FOLDER=/var/media/playlists/export
++MADSONIC_DEFAULT_PLAYLIST_BACKUP_FOLDER=/var/media/playlists/backup
++MADSONIC_DEFAULT_TRANSCODE_FOLDER=
++MADSONIC_DEFAULT_TIMEZONE=EDT
++MADSONIC_GZIP=true
++MADSONIC_TEST=false

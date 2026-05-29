@@ -1,6 +1,6 @@
 %define name madsonic
 %define version 6.2.9092
-%define release 3
+%define release 4
 %define __os_install_post \
        /usr/lib/rpm/brp-compress \
        /usr/lib/rpm/brp-strip \
@@ -17,7 +17,6 @@ Patch0: 	madsonic-6.2.9084-test.patch
 Patch1: 	madsonic-6.2.9084-sysconfig.patch
 Patch2: 	madsonic-6.2.9092-bz12305-failing.patch
 BuildRoot: /var/tmp/%{name}-%{version}-buildroot
-BuildArch: noarch
 BuildRequires: e-smith-devtools
 AutoReqProv: no
 Group:          Applications/Multimedia
@@ -25,6 +24,9 @@ License:        GPLv3
 URL:            http://madsonic.org
 
 %changelog
+* Fri May 29 2026 Jean-Philippe Pialasse <jpp@koozali.org> 6.2.9092-4.sme
+- remove noarch
+
 * Thu Oct 09 2025 BogusDateBot
 - Eliminated rpmbuild "bogus date" warnings due to inconsistent weekday,
   by assuming the date is correct and changing the weekday.
